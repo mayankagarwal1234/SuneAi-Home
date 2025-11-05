@@ -1,0 +1,23 @@
+// App.js
+import React from 'react';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import Features from './components/Features';
+import UseCases from './components/UseCases';
+import Community from './components/Community';
+import Footer from './components/Footer';
+
+function App() {
+  return (
+    <div className="min-h-screen bg-black text-white">
+      <Navbar />
+      <Hero />
+      <Features />
+      <UseCases />
+      <Community />
+      <Footer />
+    </div>
+  );
+}
+
+export default App;
